@@ -15,9 +15,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_beyond2lte.mk
+    $(LOCAL_DIR)/rr_beyond2lte.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_beyond2lte-eng \
-    infinity_beyond2lte-user \
-    infinity_beyond2lte-userdebug
+    rr_beyond2lte-eng \
+    rr_beyond2lte-user \
+    rr_beyond2lte-userdebug
